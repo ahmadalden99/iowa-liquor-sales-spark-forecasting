@@ -1,0 +1,64 @@
+# raw big data
+Iowa_Liquor_Sales.csv
+*.zip
+*.tar.gz
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.venv-spark/
+
+# notebook
+.ipynb_checkpoints/
+
+# raw big data
+Iowa_Liquor_Sales.csv
+
+# optional: semua file gede mentah
+*.zip
+*.tar.gz
+
+# python env/cache
+.venv/
+.venv-spark/
+__pycache__/
+*.pyc
+
+# notebook cache
+.ipynb_checkpoints/
+
+# spark/hadoop local
+spark-warehouse/
+metastore_db/
+derby.log
+
+# model backup folder kalau gede
+spark_models/
+
+# big raw data
+Iowa_Liquor_Sales.csv
+chunks/
+
+# HDFS checksum files
+*.crc
+.*.crc
+
+# duplicate / old notebooks
+tbd-uas.ipynb
+tbd-uas (2).ipynb
+
+# env/cache
+.venv/
+.venv-spark/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# spark local files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# model backup if too large
+spark_models/
